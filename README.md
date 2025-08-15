@@ -1,1 +1,0 @@
-# pukllaspa-yachay12
